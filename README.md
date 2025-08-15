@@ -1,1 +1,3 @@
 # Monte-Carlo-GPU-acceleration
+
+This project explores the use of GPU acceleration to improve the performance and accuracy of Monte Carlo simulations for option pricing. Starting with a baseline European option pricing engine implemented in CUDA and cuRAND, the simulation leverages the massive parallelism of modern GPUs to generate millions of price paths in milliseconds. To improve convergence without increasing computational cost, Sobol quasi-random sequences and variance reduction techniques such as antithetic variates and control variates were integrated. Benchmarks and convergence plots, generated with matplotlib and pandas, clearly show both the speedup from GPU parallelism and the accuracy gains from quasi-random number generation.
